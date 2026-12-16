@@ -209,9 +209,6 @@ defaults:
 sass:
   sass_dir: _sass
   style: compressed
-sass:
-  sass_dir: _sass
-  style: compressed
 
 permalink: /:categories/:title/
 timezone: Etc/UTC
