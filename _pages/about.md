@@ -44,7 +44,7 @@ I am a first-year PhD candidate in the HKUST NLP Group at the Hong Kong Universi
 
 ## Publications
 
-See also the [Publications](/publications/) page.
+See also the [Publications](publications/) page.
 
 1. **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond** (2025)
    - First author: Junteng Liu
